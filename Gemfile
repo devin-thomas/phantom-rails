@@ -2,7 +2,7 @@ source "https://rubygems.org"
 
 # Pinned Rails and core dependencies
 gem "rails", "~> 8.1.4"
-gem "pg", "~> 1.5"
+gem "pg", "~> 1.7"
 gem "puma", ">= 5.0"
 gem "bootsnap", require: false
 
